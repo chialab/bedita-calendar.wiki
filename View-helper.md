@@ -1,8 +1,6 @@
-A calendar view may offer a large list of filters and state anchors. Those controls can be build using the `Calendar` helper for convenience.
-
 ## Usage
 
-First of all, add the `Calendar` helper to the `AppView`.
+Add the `Calendar` helper to the `AppView`.
 
 **AppView.php**
 
