@@ -27,6 +27,12 @@ class AppView extends BaseAppView
 * `getStartDate(): FrozenTime`: get the start date of the computed range to render calendar events
 * `getEndDate(): FrozenTime|null`: get the end date of the computed range to render calendar events
 * `generateFilters(array $filters, ?bool $keepActive): array`: generate query params
-* `createFiltersForm($context, $options): string`: like `Form::create`, but the result is a `calendar-filters` form [see [Filtering](./Filtering)]
-* `closeFiltersForm(): string`: consistent alias to `Form::end`
-* `searchControl($options): string`: create an input for search
+* `createFiltersForm($context, $options): string`: generate a `calendar-filters` form [see [Filtering](./Filtering)]
+* `closeFiltersForm(): string`: close the `calendar-filters` form
+* `searchControl(?array $options): string`: create an input for search [see [Filtering](./Filtering)]
+* `dayControl(?array $options): string`: create an input for day filter [see [Filtering](./Filtering)]
+* `monthControl(?array $options): string`: create an input for month filter [see [Filtering](./Filtering)]
+* `yearControl(?array $options): string`: create an input for year filter [see [Filtering](./Filtering)]
+* `categoryControl(string $label, $category, ?array $options): string`: create checkbox input for category filter [see [Filtering](./Filtering)]
+* `tagControl(string $label, $tag, ?array $options): string`: create radio input for tag filter [see [Filtering](./Filtering)]
+* `resetControl(string $label, ?array $options): string`: generate a link that resets all filters
