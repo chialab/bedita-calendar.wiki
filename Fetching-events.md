@@ -2,7 +2,7 @@ Events-rich frontends may require a lot of views for you objects: a calendar gri
 
 The Calendar component can be used to load events, filter by date ranges and grouping by dates.
 
-## Usage
+## Load the component
 
 First, make sure the controller correctly loads the Component:
 
@@ -32,7 +32,7 @@ class AppController extends Controller {
 }
 ```
 
-### Filtering
+## Filtering
 
 You can combine Calendar methods with other components. For example, a common use case is to filter events by category using the [`CategoryComponent`](./Categories):
 
@@ -58,7 +58,7 @@ $query = $query->where(fn (QueryExpression $exp, Query $query) => $exp->notEq(
 $events = $this->paginate($query);
 ```
 
-### Range methods
+## Range methods
 
 The component exposes a list of methods useful to generate filter date ranges. You can pass the result to Calendar methods spreading arguments like in the examples above.
 
