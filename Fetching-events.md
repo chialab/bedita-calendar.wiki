@@ -12,7 +12,7 @@ class AppController extends Controller {
     {
         parent::initialize();
 
-        $this->loadComponent('Chialab/FrontendKit.Calendar');
+        $this->loadComponent('Chialab/Calendar.Calendar');
     }
 }
 ```
