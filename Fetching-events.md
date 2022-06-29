@@ -32,7 +32,7 @@ class AppController extends Controller {
 }
 ```
 
-## Filtering
+## Query events
 
 You can combine Calendar methods with other components. For example, a common use case is to filter events by category using the [`CategoryComponent`](./Categories):
 
