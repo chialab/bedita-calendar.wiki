@@ -2,7 +2,7 @@ Events-rich frontends may require a lot of views for you objects: a calendar gri
 
 The Calendar component can be used to load events, filter by date ranges and grouping by dates.
 
-## Load the component
+## Calendar component
 
 First, make sure the controller correctly loads the Component:
 
