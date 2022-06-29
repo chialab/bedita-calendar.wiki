@@ -18,3 +18,8 @@ class AppView extends BaseAppView
     }
 }
 ```
+
+## API
+
+* `getMonths()`: get the list of months
+* `getDaysInMonth($year, $month)`: get the length of the month
