@@ -36,3 +36,13 @@ class AppView extends BaseAppView
 * `categoryControl(string $label, $category, ?array $options): string`: create checkbox input for category filter [see [Filtering](./Filtering)]
 * `tagControl(string $label, $tag, ?array $options): string`: create radio input for tag filter [see [Filtering](./Filtering)]
 * `resetControl(string $label, ?array $options): string`: generate a link that resets all filters
+
+## Examples
+
+Create a link to a specific calendar date:
+
+```twig
+<a href="{{ Url.build({ '?': Calendar.generateFilters({ date: Calendar.getStartDate().addDays(7) }) }}">
+    View next 7 days
+</a>
+```
