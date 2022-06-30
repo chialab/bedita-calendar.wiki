@@ -19,6 +19,6 @@ $this->loadComponent('Chialab/Calendar.Calendar', [
 ]);
 ```
 
-## Use filters in Controller
+## Use filters in controller
 
 ## Create filters form
