@@ -56,6 +56,7 @@ Then, you can use the [Calendar helper](./View-helper) to generate the filter fo
 
 In the form, you can now render each control supported by plugin:
 
+**Category filters**
 ```twig
 {% if categories is not empty %}
     <ul>
@@ -66,4 +67,50 @@ In the form, you can now render each control supported by plugin:
         {% endfor %}
     </ul>
 {% endif %}
+```
+
+**Tag filters**
+```twig
+{% if tags is not empty %}
+    <ul>
+        {% for tag in tags %}
+            <li>
+                {{ Calendar.tagControl(tag.label, tag)|raw }}
+            </li>
+        {% endfor %}
+    </ul>
+{% endif %}
+```
+
+**Date filter**
+```twig
+<fieldset>
+    {{ Calendar.dayControl()|raw }}
+    {{ Calendar.monthControl()|raw }}
+    {{ Calendar.yearControl()|raw }}
+</fieldset>
+
+{{ Form.button(__('search'), s{ type: 'submit' })|raw }}
+
+```
+
+**Day filter**
+```twig
+{{ Calendar.rangeControl({
+    'today': __('today'),
+    'tomorrow': __('tomorrow'),
+    'this-week': __('this week'),
+    'this-weekend': __('this weekend'),
+    'this-month': __('this month'),
+})|raw }}
+```
+
+**Query filter**
+```twig
+{{ Calendar.searchControl()|raw }}
+```
+
+**Reset filters**
+```twig
+{{ Calendar.resetControl(__('reset'))|raw }}
 ```
