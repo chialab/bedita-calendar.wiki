@@ -44,8 +44,4 @@ if (!empty($this->Calendar->getTagsFilter())) {
 }
 ```
 
-```php
-
-```
-
 ## Create filters form
