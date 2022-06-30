@@ -45,3 +45,25 @@ if (!empty($this->Calendar->getTagsFilter())) {
 ```
 
 ## Create filters form
+
+Then, you can use the [Calendar helper](./View-helper) to generate the filter form. If you want to use the `<form is="calendar-filters">` Custom Element [see [Usage](./Home#usage)], use the `Calendar.createFiltersForm` method:
+
+```twig
+{{ Calendar.createFiltersForm(null, { class: 'column' })|raw }}
+  ...
+{{ Calendar.closeFiltersForm()|raw }}
+```
+
+In the form, you can now render each control supported by plugin:
+
+```twig
+{% if categories is not empty %}
+    <ul>
+        {% for category in categories %}
+            <li>
+                {{ Calendar.categoryControl(category.label, category)|raw }}
+            </li>
+        {% endfor %}
+    </ul>
+{% endif %}
+```
