@@ -7,14 +7,10 @@ When loading the component, you can configure the name of the query params used 
 ```php
 $this->loadComponent('Chialab/Calendar.Calendar', [
     'params' => [
-        'date' => 'date',
         'range' => 'range',
         'categories' => 'categories',
         'tags' => 'tags',
         'search' => 'q',
-        'day' => 'day',
-        'month' => 'month',
-        'year' => 'year',
     ],
 ]);
 ```
@@ -99,9 +95,7 @@ In the form, you can now render each control supported by plugin:
 {{ Calendar.rangeControl({
     'today': __('today'),
     'tomorrow': __('tomorrow'),
-    'this-week': __('this week'),
     'this-weekend': __('this weekend'),
-    'this-month': __('this month'),
 })|raw }}
 ```
 
