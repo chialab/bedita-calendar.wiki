@@ -42,7 +42,7 @@ class AppView extends BaseAppView
 Create a link to a specific calendar date:
 
 ```twig
-<a href="{{ Url.build({ '?': Calendar.generateFilters({ date: Calendar.getStartDate().addDays(7) }) }}">
+<a href="{{ Url.build({ '?': Calendar.generateFilters({ range: [Calendar.getStartDate().addDays(7)] }) }}">
     View next 7 days
 </a>
 ```
